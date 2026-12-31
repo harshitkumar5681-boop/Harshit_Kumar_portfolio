@@ -284,6 +284,19 @@
     .exp-top { flex-direction: column; }
     .exp-meta { text-align: left; }
   }
+  #rapidmate {scroll-margin-top:6rem}
+  .rm-work {margin-top:1.35rem;border-top:1px solid var(--border);padding-top:1.25rem}
+  .rm-work h3 {font:700 1.45rem 'Playfair Display',serif;margin-bottom:1rem}
+  .rm-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:.9rem}
+  .rm-grid article {background:var(--cream);border:1px solid var(--border);border-radius:12px;padding:1.15rem;display:flex;flex-direction:column;align-items:flex-start;gap:.65rem}
+  .rm-grid h4 {font-size:1.03rem;line-height:1.35;color:var(--ink)}
+  .rm-work p {font-size:.9rem;line-height:1.6;color:#b9c7da}
+  .rm-work a {color:var(--gold-dark);font-size:.86rem;text-underline-offset:3px}
+  .rm-grid article>a:first-of-type {margin-top:auto}
+  .rm-grid a[href^="rapidmate/"] {background:#ffc72b;color:#131314;padding:.65rem .9rem;border-radius:6px;text-decoration:none;font-weight:700}
+  .rm-work a:hover {text-decoration:underline}
+  .rm-work a:focus-visible {outline:2px solid white;outline-offset:4px}
+  .rm-foot {margin-top:1rem}
 </style>
 </head>
 <body>
@@ -308,6 +321,7 @@
     <p>MBA Candidate at Indian Institute of Technology, Dhanbad with 3.5 years at Tata Consultancy Services as a System Engineer. I bring a rare blend of hands-on analytics, ERP expertise, and MBA-level strategy thinking.</p>
     <div class="hero-btns">
       <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#rapidmate" class="btn-outline">Explore Rapidmate</a>
       <a href="#" id="hero-contact" class="btn-outline">Get in Touch</a>
     </div>
   </div>
@@ -528,7 +542,7 @@
   </div>
 
   <!-- Rapidmate -->
-  <div class="exp-card">
+  <div class="exp-card" id="rapidmate">
     <div class="exp-top">
       <div>
         <div class="exp-company">Rapidmate</div>
@@ -545,7 +559,37 @@
         <li>Researched <strong>25+</strong> logistics competitors and <strong>10+</strong> investors, building investment materials supporting fundraising discussions.</li>
         <li>Conducted market research across logistics and enterprise customer segments of France to identify growth opportunities and proposed <strong>3</strong> go-to-market strategies.</li>
         <li>Partnered directly with the founder and CXO team on product roadmap and strategic initiatives.</li>
+        <li>Coordinated team tasks and tracked progress using <strong>Notion</strong> and <strong>Microsoft Planner</strong>.</li>
       </ul>
+      <div class="rm-work">
+        <h3>Rapidmate product work</h3>
+        <div class="rm-grid">
+          <article>
+            <h4>Enterprise billing</h4>
+            <p>How do seven services become four invoices? Select <strong>Create Billing Run</strong>, keep the default week and review the drafts to see how supplier and tax rules affect grouping.</p>
+            <a target="_blank" rel="noopener" href="rapidmate/admin.html">Launch admin demo ↗</a>
+          </article>
+          <article>
+            <h4>Checkout &amp; partial payments</h4>
+            <p>Choose a courier tax status, issue a sample invoice and record a €5 payment. The ledger shows how much the customer still owes.</p>
+            <a target="_blank" rel="noopener" href="rapidmate/checkout.html">Launch checkout demo ↗</a>
+          </article>
+          <article>
+            <h4>Stripe payments &amp; payouts</h4>
+            <p>I mapped what happens when a payment fails, a confirmation arrives twice or a courier payout needs to be retried.</p>
+            <a target="_blank" rel="noopener" href="https://github.com/harshitkumar5681-boop/Rapidmate_work_portfolio/blob/main/workflows/Payment-Flowchart.pdf">Pay Now and Pay Later · PDF</a>
+            <a target="_blank" rel="noopener" href="https://github.com/harshitkumar5681-boop/Rapidmate_work_portfolio/blob/main/workflows/DP-Flowcharts.pdf">Courier onboarding and payouts · PDF</a>
+            <a target="_blank" rel="noopener" href="https://github.com/harshitkumar5681-boop/Rapidmate_work_portfolio/raw/refs/heads/main/requirements/Stripe-User-Stories-and-Acceptance-Criteria.docx">User stories and acceptance criteria · DOCX</a>
+          </article>
+          <article>
+            <h4>Tracking &amp; courier assignment</h4>
+            <p>I designed recipient-specific tracking for multi-stop deliveries and compared Uber, Zomato and Rapido to propose how to handle competing courier claims.</p>
+            <a target="_blank" rel="noopener" href="https://github.com/harshitkumar5681-boop/Rapidmate_work_portfolio/raw/refs/heads/main/requirements/Multi-Drop-Tracking-PRD.docx">Multi-drop tracking PRD · DOCX</a>
+            <a target="_blank" rel="noopener" href="https://github.com/harshitkumar5681-boop/Rapidmate_work_portfolio/raw/refs/heads/main/requirements/Order-Assignment-and-Competitor-Analysis.docx">Dispatch PRD and competitor analysis · DOCX</a>
+          </article>
+        </div>
+        <p class="rm-foot">Both demos use fictional data and simulate transactions. <a target="_blank" rel="noopener" href="https://github.com/harshitkumar5681-boop/Rapidmate_work_portfolio">Explore the case studies and design revisions on GitHub ↗</a></p>
+      </div>
     </div>
   </div>
 
